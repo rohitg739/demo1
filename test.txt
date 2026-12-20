@@ -1,0 +1,79 @@
+================================
+       DEVOPS DUMMY DATA
+================================
+
+PROJECT DETAILS
+
+Project ID: PRJ001
+Project Name: E-Commerce Application
+Environment: Production
+Status: Active
+
+--------------------------------
+EMPLOYEE DETAILS
+--------------------------------
+
+Employee ID: EMP001
+Name: Rahul Patil
+Role: DevOps Engineer
+Email: rahul@example.com
+
+--------------------------------
+JENKINS DETAILS
+--------------------------------
+
+Job Name: Build_Ecommerce
+Build Number: 105
+Build Status: SUCCESS
+Build Duration: 2 Minutes
+Last Build: 2026-12-20
+
+--------------------------------
+DOCKER DETAILS
+--------------------------------
+
+Container ID: CON12345
+Image Name: nginx
+Version: latest
+Container Status: Running
+Port: 8080
+
+--------------------------------
+KUBERNETES DETAILS
+--------------------------------
+
+Pod Name: ecommerce-pod-01
+Namespace: production
+Status: Running
+Replicas: 3
+Node: worker-node-01
+
+--------------------------------
+AWS DETAILS
+--------------------------------
+
+Instance ID: i-1234567890
+Instance Type: t2.micro
+Region: ap-south-1
+Status: Running
+
+--------------------------------
+GIT DETAILS
+--------------------------------
+
+Repository: ecommerce-app
+Branch: main
+Commit ID: abc123xyz
+Commit Status: Success
+
+--------------------------------
+DEPLOYMENT DETAILS
+--------------------------------
+
+Deployment ID: DEP001
+Application: E-Commerce
+Environment: Production
+Status: SUCCESS
+================================
+END OF FILE
+================================
